@@ -1,0 +1,6 @@
+{
+  "name": "Vestibular AI",
+  "description": "Plataforma inteligente de preparação para vestibulares com filtros avançados, catálogo de cursos e planos de estudos personalizados gerados por IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
